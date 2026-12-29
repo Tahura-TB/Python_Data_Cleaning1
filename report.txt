@@ -1,0 +1,3 @@
+Data Cleaning Report
+Total rows: 4
+Missing values: 2
